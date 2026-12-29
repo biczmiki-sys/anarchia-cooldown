@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "anarchia_cooldown",
+  "version": "1.0.0",
+  "name": "Anarchia Cooldown",
+  "description": "Licznik czasu odnowienia przedmiotów eventowych.",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.cooldown.CooldownMod"] },
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "fabric-api": "*" }
+}
